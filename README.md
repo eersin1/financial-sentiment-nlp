@@ -1,6 +1,6 @@
 # Financial News Sentiment → Stock Returns
 
-AP Statistics research project (Robert College, 2025–26) investigating whether LLM-scored financial news sentiment can predict short-term stock returns.
+Research project investigating whether LLM-scored financial news sentiment can predict short-term stock returns.
 
 ## What it does
 
